@@ -5,8 +5,8 @@
   "bitCount": 8379786,
   "hashCount": 17,
   "murmurSeed": 0,
-  "url": "https://raw.githubusercontent.com/ticsmart/ciberescudo-blockeddomains/main/urlfilter_prefilter.bloom",
+  "url": "https://github.com/ticsmart/ciberescudo-blockeddomains/releases/download/v204/urlfilter_prefilter.bloom",
   "signedHash": "DsZ2opXC4tLuu4P262VsGbPv7uksvMONhwY94Sw0d4jhKbDZkCEjFpfFuSEgRgc0ycKFTRt7mjl/wrFAOSJrDw==",
-  "countsUrl": "https://raw.githubusercontent.com/ticsmart/ciberescudo-blockeddomains/main/urlfilter_prefilter.counts",
+  "countsUrl": "https://github.com/ticsmart/ciberescudo-blockeddomains/releases/download/v204/urlfilter_prefilter.counts",
   "countsSignedHash": "B/8TSCohkqMen2puV/t0ZhHGOAU1BESA1DniIBfzcv3cVmmtOSX5D8ZXOvfDbIhDZfGPhy8P7UmmpCfVUCVQBQ=="
 }
