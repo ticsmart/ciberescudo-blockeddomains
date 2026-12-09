@@ -1,12 +1,12 @@
 {
-  "version": 206,
-  "tag": "09f6b43d9ac90cfecf91565fcb7d44111e824f9cfef01f2f126525f7b80cbb07",
-  "domainCount": 349621,
-  "bitCount": 8377845,
+  "version": 207,
+  "tag": "9bfd551eb32b96adaeefecb82a3b3d6ef4f5cb7b406e657423c66351542cff81",
+  "domainCount": 349460,
+  "bitCount": 8373987,
   "hashCount": 17,
   "murmurSeed": 0,
-  "url": "https://github.com/ticsmart/ciberescudo-blockeddomains/releases/download/v206/urlfilter_prefilter.bloom",
-  "signedHash": "bZaisDLi+uxQvlwBs08jcwn/CSDdiiaSu/exVPQzyg4rx+DNM6kdERt+EgMHyk2J8pfdCgGIbOByx1VTUczyAA==",
-  "countsUrl": "https://github.com/ticsmart/ciberescudo-blockeddomains/releases/download/v206/urlfilter_prefilter.counts",
-  "countsSignedHash": "mt5NPrM1B5MS9kWVR3Bo67sFZp/J6A8akBjKiBrJ7tOVvqnhQE5NhPbmYSGqOC8WQyGft4b0I5BIlvCwA9NSBw=="
+  "url": "https://raw.githubusercontent.com/ticsmart/ciberescudo-blockeddomains/main/urlfilter_prefilter.bloom",
+  "signedHash": "gwdmDrA/+H9m9Af8QsFiPLlAwYqfL98nv2hxTJkgVT7xeGBXvPkSq2mdPQZOo8Hi8jUV952IrCm7hJiR+7fBCg==",
+  "countsUrl": "https://raw.githubusercontent.com/ticsmart/ciberescudo-blockeddomains/main/urlfilter_prefilter.counts",
+  "countsSignedHash": "ikUSKcrTjbp1XQujVXPikAggxjNXpOrYV+ZVdFFXI2Kuy1Olhgek4aVn04qyMToS2khuN50m7VQdhTPzzE8JDA=="
 }
